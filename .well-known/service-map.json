@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "domain": "thinocorp.com",
+  "updated": "2026-12-06T20:15:00Z",
+  "services": [
+    {
+      "id": "web",
+      "endpoint": "https://thinocorp.com",
+      "type": "web",
+      "description": "Primary domain portal and DARIEL BY thinocorp"
+    },
+    {
+      "id": "links",
+      "endpoint": "https://links.thinocorp.com",
+      "type": "redirect",
+      "description": "Deterministic URL shortener and profile hub"
+    }
+  ]
+}
